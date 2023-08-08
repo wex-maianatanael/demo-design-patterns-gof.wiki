@@ -2,4 +2,4 @@
 
 - Class diagram
 
-<img width="540" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/75b2905c-ef7a-4f01-b2e4-2a86580efba8">
+<img width="537" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/06e41792-e9ce-4400-a25b-9e3e916e0f74">
