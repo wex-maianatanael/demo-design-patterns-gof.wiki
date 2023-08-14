@@ -23,6 +23,8 @@
 
   - Domain entities
 
+    <img width="563" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/b1dd6d80-c010-4857-9a84-a18bff67211a">
+
 ## Benefits
 
 1. **Separation of concerns:** 
