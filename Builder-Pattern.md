@@ -5,7 +5,23 @@
 - Class diagram
   - ℹ️ _You can open this image in another tab to get a better resolution._
 
-<img width="537" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/06e41792-e9ce-4400-a25b-9e3e916e0f74">
+  - Interfaces
+
+    <img width="565" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/0c983521-a67b-43c9-984a-583ce8fd27d3">
+
+  - Builders
+
+    <img width="537" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/5a8bfb4d-47bc-48c5-8d12-38743d5d4ab8">
+
+  - Director
+
+    <img width="138" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/a892fd66-ec0a-4efd-8983-1f40a2cd3fb9">
+
+  - DTOs
+
+    <img width="547" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/1b3797ca-65db-4331-b945-983a6141f8f4">
+
+  - Domain entities
 
 ## Benefits
 
