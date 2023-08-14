@@ -1,6 +1,6 @@
 ## Overview
 
-> _This patter let us to construct complex objects step by step. Through this pattern, we're able to create objects composed of different parts, allowing flexible and controlled construction._
+This patter let us to construct complex objects step by step. Through this pattern, we're able to create objects composed of different parts, allowing flexible and controlled construction.
 
 - Class diagram
   - ℹ️ _You can open this image in another tab to get a better resolution._
@@ -82,7 +82,33 @@
 
 ## Where to apply
 
-🚧 
+The Builder design pattern is especially useful when you need to create complex objects that have many parts and possible configurations. Here are some situations where you might consider applying the Builder pattern:
+
+**Construction of Complex Objects:** 
+> _The Builder pattern is ideal for objects that have many attributes and parts, and where direct creation of an object using a single constructor would become confusing or inefficient._
+
+**Different Configurations:** 
+> _When you need to create multiple variants of an object with different configurations or options, the Builder pattern allows you to define different builders to handle these variations._
+
+**Step-by-Step Construction Process:**
+> _If constructing an object involves several steps that must be performed in a specific order, the Builder pattern helps organize the construction process into clear steps._
+
+**Hiding Complexity:**
+> _If the object construction process is complex and involves multiple interactions between parts, the Builder pattern helps hide this complexity from clients creating the objects._
+
+**Avoiding Telescopic Constructors:**
+> _When you have a large number of constructor parameters or many possible parameter combinations, the Builder pattern avoids creating overloaded and hard-to-understand constructors._
+
+**Code Reusability:**
+> _The Builder pattern allows you to reuse common construction code between different complex objects, making maintenance easier and reducing code duplication._
+
+**Conditional Creation Scenarios:**
+> _If creating a complex object involves conditional scenarios or complex logic to determine which parts should be included, the Builder pattern can help manage these situations in an organized manner._
+
+**Abstraction of Construction:**
+> _The Builder pattern separates the object construction logic into specialized builders. This allows you to create a clean abstraction of construction, making the code more modular and readable._
+
+Common examples of applying the Builder pattern include creating documents in a word processor, assembling customized product orders in an e-commerce system, or building complex queries in a database system.
 
 ## External Refs.
 
