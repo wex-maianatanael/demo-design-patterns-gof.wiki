@@ -64,3 +64,7 @@ This patter let us to construct complex objects step by step. Through this patte
 ## Where to apply
 
 🚧 
+
+## External Refs.
+
+🚧 
