@@ -3,6 +3,7 @@
 > _This patter let us to construct complex objects step by step. Through this pattern, we're able to create objects composed of different parts, allowing flexible and controlled construction._
 
 - Class diagram
+  - ℹ️ _You can open this image in another tab to get a better resolution._
 
 <img width="537" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/06e41792-e9ce-4400-a25b-9e3e916e0f74">
 
