@@ -2,26 +2,26 @@
 
 This patter let us to construct complex objects step by step. Through this pattern, we're able to create objects composed of different parts, allowing flexible and controlled construction.
 
-- Class diagram
+- Class diagrams:
   - ℹ️ _You can open this image in another tab to get a better resolution._
 
-  - Interfaces
+  - Interfaces:
 
     <img width="565" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/0c983521-a67b-43c9-984a-583ce8fd27d3">
 
-  - Builders
+  - Builders:
 
     <img width="537" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/5a8bfb4d-47bc-48c5-8d12-38743d5d4ab8">
 
-  - Director
+  - Director:
 
     <img width="138" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/a892fd66-ec0a-4efd-8983-1f40a2cd3fb9">
 
-  - DTOs
+  - DTOs:
 
     <img width="547" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/1b3797ca-65db-4331-b945-983a6141f8f4">
 
-  - Domain entities
+  - Domain entities:
 
     <img width="563" alt="image" src="https://github.com/wex-maianatanael/demo-design-patterns-gof/assets/97063562/b1dd6d80-c010-4857-9a84-a18bff67211a">
 
