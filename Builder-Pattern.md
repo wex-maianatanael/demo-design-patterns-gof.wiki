@@ -112,4 +112,4 @@ Common examples of applying the Builder pattern include creating documents in a 
 
 ## External Refs.
 
-🚧 
+1. [Refactoring Guru - Builder Pattern](https://refactoring.guru/design-patterns/builder)
